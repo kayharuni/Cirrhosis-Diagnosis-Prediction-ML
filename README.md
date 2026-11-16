@@ -7,6 +7,11 @@ Hepatitis C and Cirrhosis Diagnostic Tool
 ## Description
 This project/service allows user or clinicians predict the risk of having Cirrhosis and Hepatitis C using clinical data such as age, sex, cholesterol, HDL, LDL, and more parameters. 
 
+## Data source
+This dataset is public and obtained from Kaggle, it contains electronic health records of 123 patients diagnosed with hepatitis C, collected at Kanazawa University in Japan.
+https://www.kaggle.com/datasets/davidechicco/hepatitis-c-ehrs-from-japan/data
+
+
 ## Installation
 Python 3.10.19
 
